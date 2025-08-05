@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register - SRMCEM TechFest</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>TechFest Registration</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="register.html">Register</a>
+      <a href="schedule.html">Schedule</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+  </header>
+
+  <section style="padding: 40px; max-width: 600px; margin: auto;">
+    <h2>Register for TechFest 2025</h2>
+    <form onsubmit="return validateForm()" action="thankyou.html" method="GET">
+      <label>First Name:</label>
+      <input type="text" id="fname" placeholder="Enter first name"><br><br>
+
+      <label>Last Name:</label>
+      <input type="text" id="lname" placeholder="Enter last name"><br><br>
+
+      <label>Email:</label>
+      <input type="email" id="email" placeholder="Enter email"><br><br>
+
+      <label>Password:</label>
+      <input type="password" id="password" placeholder="Enter password"><br><br>
+
+      <label>Confirm Password:</label>
+      <input type="password" id="confirmpassword" placeholder="Confirm password"><br><br>
+
+      <label>Event Selected:</label>
+      <select>
+        <option value="">-- Select Event --</option>
+        <option>Hackathon</option>
+        <option>Robo Race</option>
+        <option>Poster Presentation</option>
+        <option>Code War</option>
+      </select><br><br>
+
+      <button class="btn" type="submit">Submit</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 SRMCEM TechFest</p>
+  </footer>
+</body>
+</html>

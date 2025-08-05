@@ -1,0 +1,131 @@
+/* Base Style */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f8ff; /* AliceBlue */
+  color: #0a2540; /* Dark Navy */
+}
+
+/* Header and Footer */
+header, footer {
+  background-color: #0077cc;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+}
+
+/* Navigation */
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+nav a {
+  background-color: #cce6ff;
+  color: #004080;
+  padding: 10px 20px;
+  margin: 5px;
+  text-decoration: none;
+  border: 1px solid #3399ff;
+  border-radius: 8px;
+  transition: background 0.3s;
+}
+
+nav a:hover {
+  background-color: #99ccff;
+}
+
+/* Main Content */
+main, section {
+  padding: 20px;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #003366;
+}
+
+/* Paragraphs and Text */
+p {
+  line-height: 1.6;
+}
+
+/* Forms */
+form {
+  background-color: #e6f2ff;
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #3399ff;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #003366;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #7a9bbd;
+}
+
+/* Buttons */
+button {
+  background-color: #0077cc;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #005fa3;
+}
+
+/* Gallery Images */
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: center;
+}
+
+.gallery img {
+  width: 280px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Contact Section */
+.contact-info {
+  background-color: #e0f0ff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .gallery img {
+    width: 90%;
+  }
+
+  form {
+    padding: 15px;
+  }
+}
